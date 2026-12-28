@@ -1,0 +1,7 @@
+include README.md README.zh-CN.md NOTICE.md BACKEND.md COMMON_FIELDS.md ENSEMBLES.md PULSES.md LICENSE LICENSE.mumax3-opt CITATION.cff
+include test_*.py
+include stress_plan.py
+include tools/build_dist.py tools/check_gpu.py
+recursive-include examples *.json *.csv
+recursive-include maglanes *.py *.json
+global-exclude *.py[cod] *.pkl *.dll *.exe *.npz *.npy

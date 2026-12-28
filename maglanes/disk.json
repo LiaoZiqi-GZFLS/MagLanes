@@ -1,0 +1,27 @@
+{
+  "schema": "maglanes/disk-v1",
+  "study": 130,
+  "nx": 16,
+  "ny": 16,
+  "cell_m": [1.25e-9, 1.25e-9, 1e-9],
+  "diameter_m": 2e-8,
+  "injection_radius_m": 1e-8,
+  "readout_radius_m": 1e-8,
+  "initial_direction": [0.01, 0.01, 0.99],
+  "temperature_K": 300,
+  "alpha": 0.01,
+  "Ms_A_per_m": 1100000,
+  "A_J_per_m": 1.3e-11,
+  "Ku_J_per_m3": 1120000,
+  "D_J_per_m2": 0.003,
+  "B_ext_T": [0, 0, 0],
+  "polarizer": [0, 0, 1],
+  "polarization": 0.44,
+  "dt_as": 5000,
+  "durations_as": [40000, 80000, 40000],
+  "conditions": [
+    {"id": 1, "J_A_per_m2": -9.6e10},
+    {"id": 2, "J_A_per_m2": -1.2e11}
+  ],
+  "repeats": 2
+}

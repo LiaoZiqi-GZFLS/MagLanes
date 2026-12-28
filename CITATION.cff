@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use MagLanes in research, please cite the software and record the version or commit you used."
+type: software
+title: MagLanes
+authors:
+  - family-names: Liao
+    given-names: Ziqi
+repository-code: "https://github.com/LiaoZiqi-GZFLS/MagLanes"
+version: "0.1.0.dev6"
+license: MIT
+keywords:
+  - micromagnetics
+  - stochastic dynamics
+  - computational physics
+  - GPU

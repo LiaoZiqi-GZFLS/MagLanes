@@ -1,0 +1,24 @@
+{
+  "schema": "maglanes/film-v1",
+  "study": 29102,
+  "nx": 16,
+  "ny": 16,
+  "cell_m": [2e-9, 2e-9, 1e-9],
+  "injection_radius_m": 1e-8,
+  "temperature_K": 300,
+  "alpha": 0.15,
+  "Ms_A_per_m": 580000,
+  "A_J_per_m": 1.5e-11,
+  "Ku_J_per_m3": 300000,
+  "D_J_per_m2": 0.001,
+  "B_ext_T": [0, 0, 0.008],
+  "polarizer": [0, 1, 0],
+  "polarization": 0.5,
+  "dt_as": 5000,
+  "durations_as": [40000, 80000, 40000],
+  "conditions": [
+    {"id": 1, "J_A_per_m2": 2e12},
+    {"id": 2, "J_A_per_m2": -2e12}
+  ],
+  "repeats": 2
+}

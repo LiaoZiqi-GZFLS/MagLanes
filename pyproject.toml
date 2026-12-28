@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=78.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maglanes"
+version = "0.1.0.dev6"
+authors = [{name = "Ziqi Liao"}]
+requires-python = ">=3.10"
+description = "Reproducible batched stochastic micromagnetic experiments in single-layer films"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE.mumax3-opt", "NOTICE.md"]
+keywords = ["micromagnetics", "stochastic dynamics", "cuda"]
+
+[project.urls]
+Repository = "https://github.com/LiaoZiqi-GZFLS/MagLanes"
+Issues = "https://github.com/LiaoZiqi-GZFLS/MagLanes/issues"
+
+[project.scripts]
+maglanes = "maglanes.__main__:main"
+
+[project.optional-dependencies]
+analysis = ["numpy>=1.26"]
+physics = ["numpy>=1.26", "torch>=2.6"]
+cuda = ["numpy>=1.26", "torch>=2.6", "triton-windows>=3.4; sys_platform == 'win32'", "triton>=3.2; sys_platform == 'linux'"]
+
+[tool.setuptools]
+packages = ["maglanes", "maglanes.physics"]
+
+[tool.setuptools.package-data]
+maglanes = ["film.json", "disk.json", "pulse.json", "ensemble.json", "reference.json"]
